@@ -1170,6 +1170,7 @@
 
 ## others 
 
+- [mozilla/cargo-vet](https://github.com/mozilla/cargo-vet) - supply-chain security for Rust
 - [aws/aws-emulator](https://github.com/aws/aws-emulator) - AWS Emulator is a local emulator of the AWS APIs.
 - [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) - Keep your coding agent up to date with the latest web best practices
 - [oz9un/sshole](https://github.com/oz9un/sshole) - openssh on musl accepted any 257+ char password for accounts with no password. since 2016. check.sh, poc, patch.
@@ -1451,6 +1452,7 @@
 
 ## rust 
 
+- [google/anneal](https://github.com/google/anneal) - Formal verification for Rust programs in Lean 4
 - [betrusted-io/xous-core](https://github.com/betrusted-io/xous-core) - The Xous microkernel
 - [nyx-space/hifitime](https://github.com/nyx-space/hifitime) - An overflow-safe, high-performance datetime library providing leap-second-correct nanosecond precision across UTC, GPST, and relativistic time-scales. Flight-proven in lunar and deep-space missions.
 - [paupino/rust-decimal](https://github.com/paupino/rust-decimal) - Decimal number implementation written in pure Rust suitable for financial and fixed-precision calculations.
