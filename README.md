@@ -24,6 +24,7 @@
 - [KiCad Layout](#kicad-layout)
 - [Kotlin](#kotlin)
 - [LLVM](#llvm)
+- [Lean](#lean)
 - [Lua](#lua)
 - [Makefile](#makefile)
 - [Markdown](#markdown)
@@ -272,6 +273,10 @@
 
 - [llvm/llvm-project](https://github.com/llvm/llvm-project) - The LLVM Project is a collection of modular and reusable compiler and toolchain technologies.
 
+## Lean 
+
+- [google/anneal](https://github.com/google/anneal) - Formal verification for Rust programs in Lean 4
+
 ## Lua 
 
 - [TheKing0x9/cuteness-overload](https://github.com/TheKing0x9/cuteness-overload) - A tiny puzzle platformer about saving the cute world from demon incursion.
@@ -366,6 +371,7 @@
 
 ## Rust 
 
+- [mozilla/cargo-vet](https://github.com/mozilla/cargo-vet) - supply-chain security for Rust
 - [aws/aws-emulator](https://github.com/aws/aws-emulator) - AWS Emulator is a local emulator of the AWS APIs.
 - [betrusted-io/xous-core](https://github.com/betrusted-io/xous-core) - The Xous microkernel
 - [nyx-space/hifitime](https://github.com/nyx-space/hifitime) - An overflow-safe, high-performance datetime library providing leap-second-correct nanosecond precision across UTC, GPST, and relativistic time-scales. Flight-proven in lunar and deep-space missions.
