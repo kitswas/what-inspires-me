@@ -273,7 +273,7 @@
 
 ## android 
 
-- [sidtech-solutions/syncup](https://github.com/sidtech-solutions/syncup) - SyncUp: an open-source Syncthing client for iOS and Android, powered by react-native
+- [siddarthkay/syncup](https://github.com/siddarthkay/syncup) - SyncUp: an open-source Syncthing client for iOS and Android, powered by react-native
 - [ente/ente](https://github.com/ente/ente) - 💚 End-to-end encrypted cloud for everything.
 - [mackron/miniaudio](https://github.com/mackron/miniaudio) - Audio playback and capture library written in C, in a single source file.
 - [zenfyrdev/bootloader-unlock-wall-of-shame](https://github.com/zenfyrdev/bootloader-unlock-wall-of-shame) - Keeping track of companies that "care about your data 🥺"
@@ -757,7 +757,7 @@
 
 ## golang 
 
-- [sidtech-solutions/syncup](https://github.com/sidtech-solutions/syncup) - SyncUp: an open-source Syncthing client for iOS and Android, powered by react-native
+- [siddarthkay/syncup](https://github.com/siddarthkay/syncup) - SyncUp: an open-source Syncthing client for iOS and Android, powered by react-native
 - [ente/ente](https://github.com/ente/ente) - 💚 End-to-end encrypted cloud for everything.
 - [nektos/act](https://github.com/nektos/act) - Run your GitHub Actions locally 🚀
 - [golang-standards/project-layout](https://github.com/golang-standards/project-layout) - Standard Go Project Layout
@@ -857,7 +857,7 @@
 
 ## ios 
 
-- [sidtech-solutions/syncup](https://github.com/sidtech-solutions/syncup) - SyncUp: an open-source Syncthing client for iOS and Android, powered by react-native
+- [siddarthkay/syncup](https://github.com/siddarthkay/syncup) - SyncUp: an open-source Syncthing client for iOS and Android, powered by react-native
 - [ente/ente](https://github.com/ente/ente) - 💚 End-to-end encrypted cloud for everything.
 - [mackron/miniaudio](https://github.com/mackron/miniaudio) - Audio playback and capture library written in C, in a single source file.
 - [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) - An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.
@@ -1428,7 +1428,7 @@
 
 ## react-native 
 
-- [sidtech-solutions/syncup](https://github.com/sidtech-solutions/syncup) - SyncUp: an open-source Syncthing client for iOS and Android, powered by react-native
+- [siddarthkay/syncup](https://github.com/siddarthkay/syncup) - SyncUp: an open-source Syncthing client for iOS and Android, powered by react-native
 - [ritz078/transform](https://github.com/ritz078/transform) - A polyglot web converter.
 
 ## reactjs 
